@@ -1,0 +1,19 @@
+{
+  "name": "ultracode-engine",
+  "displayName": "Ultracode Engine",
+  "version": "1.0.0",
+  "description": "Forces Claude (especially Sonnet 5.6) to operate at Opus 5.6 Ultracode depth via structured slash commands, adversarial subagents, and deterministic Python lifecycle hooks.",
+  "author": {
+    "name": "alx.back"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ultracode",
+    "hooks",
+    "reasoning",
+    "code-quality",
+    "self-audit",
+    "sonnet",
+    "opus"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ultracode-engine-marketplace",
+  "owner": {
+    "name": "alx.back"
+  },
+  "plugins": [
+    {
+      "name": "ultracode-engine",
+      "source": "./",
+      "description": "Pushes Sonnet 5.6 to Opus 5.6 Ultracode depth using commands, adversarial subagents, and deterministic lifecycle hooks.",
+      "version": "1.0.0"
+    }
+  ]
+}
